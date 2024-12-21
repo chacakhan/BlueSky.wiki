@@ -531,35 +531,53 @@ _**Ομαλή μετάβαση & στρατηγικές για μια καλύτ
 **Χρηστικά Feeds**
 
 →[ Popular with Friends  ](https://bsky.app/profile/bsky.app/feed/with-friends)—  Αναρτήσεις δημοφιλείς ανάμεσα στους λογαριασμούς που ακολουθείς
+
 →[ Quiet Posters](https://bsky.app/profile/why.bsky.team/feed/infreq) — Posts από accounts που ακολουθείς αλλά δεν ποστάρουν συχνά
+
 →[ Catchup](https://bsky.app/profile/orthanc.nz/feed/catchup)  —  Posts που μεσολάβησαν από την τελευταία φορά που συνδέθηκες από accounts που ακολουθείς με έμφαση στα πιο δημοφιλή εξ αυτών. Με λίγα λόγια όσα σημαντικά για σένα μπορεί να σου έχουν διαφύγει. Δεν περιλαμβάνει reposts.
+
 →[ Followers Liked](https://bsky.app/profile/feed.ramen.fyi/feed/followers-liked)  —  Posts καθώς γίνονται like από ανθρώπους που ακολουθείς
+
 →[ The Good Stuff](https://bsky.app/profile/orthanc.nz/feed/oi8ydnb44i8y)  —  Posts με απήχηση από accounts που ακολουθείς αλλά και αλληπιδράς συχνά καθώς δημοσιεύονται. Χωρίς retweets
- →[ The ‘Gram](https://bsky.app/profile/did:plc:vpkhqolt662uhesyj6nxm7ys/feed/followpics)  —  Μόνο posts που περιέχουν φωτογραφίες από accounts που ακολουθείς
+
+→[ The ‘Gram](https://bsky.app/profile/did:plc:vpkhqolt662uhesyj6nxm7ys/feed/followpics)  —  Μόνο posts που περιέχουν φωτογραφίες από accounts που ακολουθείς
 
 **Feeds Διεθνούς Ενδιαφέροντος**
 
 →[ Catch Up](https://bsky.app/profile/skyfeed.xyz/feed/catch-up)  —  Τα πιο δημοφιλή posts στο BlueSky τις τελευταίες 24ώρες
+
 →[ World News](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetg7jyztrs)  —  Posts διεθνών μέσων ενημέρωσης, δημοσιογράφων, αναλυτών κλπ
+
 →[ Official Orgs](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetjx6nggi6)  — Posts από διεθνείς θεσμούς, κόμματα, πολιτικούς
+
 →[ 💻7d](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7pzrsa46s)  —  Τα πιο δημοφιλή τεχνολογικά άρθρα της εβδομάδας
+
 →[ Gift Articles](https://bsky.app/profile/davidsacerdote.bsky.social/feed/aaaixbb5liqbu) — Posts με links για άρθρα που κανονικά βρίσκονται πίσω από paywalls
 
 **Feeds Ελληνικού Ενδιαφέροντος**
 
 →[ Greek Media](https://bsky.app/profile/chacakhan.bsky.social/feed/aaanwl57igwhu)  —  Posts ελληνικών μέσων ενημέρωσης με ειδησεογραφική ροή
+
 →[ Greek Journos](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaejajqinbiu)  —  Posts ελλήνων δημοσιογράφων, αναλυτών και οργανσιμών ερευνητικής δημοσιογραφίας
+
 →[ 🇬🇷Best12h](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7wrst7scm) — Τα most shared ελληνόφωνα posts του 12ώρου
+
 →[ Greek: What’s Hot 🔥](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamjuxoetdwg) — Τα most liked ελληνόφωνα posts του 12ώρου
+
 →[ Greek Newskies](https://bsky.app/profile/newskies.flicknow.xyz/feed/newskie-el) — Παρθενικά posts ελληνόφωνων accounts καθώς δημοσιεύονται
+
 →[ Greek Politics](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetitqt5gkk) — Posts ελληνικων κομμάτων, θεσμών, πολιτικών
+
 →[ 🇬🇷❓️ Ερωτήσεις](https://bsky.app/profile/scarlett-w3.bsky.social/feed/aaai7onlrewyo) — Posts στα ελληνικά που περιλαμβάνουν κάποιας μορφής ερώτηση
+
 →[ Έρωτας](https://bsky.app/profile/idiotypos.bsky.social/feed/aaanvgmytsun6)  —  Posts στα ελληνικά που αναφέρονται στον Έρωτα
+
 →[ Greek](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamta7e2tnbw)  —  Όλα τα posts στα ελληνικά καθώς δημοσιεύονται
 
 **Δημιουργικά Feeds**
 
 →[ One-Liners](https://bsky.app/profile/retr0.id/feed/aaajaamvmcjey) — Πρόσφατα posts με απήχηση που είναι μικρά σε μέγεθος και στακάτα
+
 →[ Dream Logs](https://bsky.app/profile/retr0.id/feed/aaad36zrt7aii) — Posts με αναφορά σε όνειρα
 
 ### 3.1.5  —  Φτιάξτε τα δικά σας feeds
@@ -567,8 +585,11 @@ _**Ομαλή μετάβαση & στρατηγικές για μια καλύτ
 _Screenshot από το interface του feed generator skyfeed.app_
 
 Υπάρχουν ήδη αρκετές εφαρμογές που με ένα σχετικά απλό interface και πάντως χωρίς γνώση ανάπτυξης κώδικα δίνουν τη δυνατότητα στον καθένα να δημιουργήσει τα δικά του Feeds ενώ σίγουρα πρόκειται πολύ σύντομα να δημιουργηθούν περισσότερες. Μπορείτε για παράδειγμα να ζητήσετε: 1) Φέρε μου όλα τα posts του δικτύου, 2) Των τελευταίων 7 ημερών, 3) Εξαιρουμένων αυτών που δεν είναι στα Ελληνικά, 4) Που περιλαμβάνουν τη λέξη Twitter ή BlueSky ή Τουίτερ ή Μπλου, 5) Από αυτό με τα περισσότερα shares προς αυτό με τα λιγότερα. Θα πάρετε πίσω[ αυτή τη ροή](https://bsky.app/profile/did:plc:kar474joa3lghn6v4n32yhre/feed/aaall63x5nivg) που δείχνει τα δημοφιλέστερα ελληνόφωνα posts που μιλάνε για το Twitter και το BlueSky την τελευταία εβδομάδα. Άλλοι άνθρωποι μπορούν να εγκαταστήσουν αυτή τη ροή στο δικό τους BlueSky ώστε να την παρακολουθούν από καιρό σε καιρό αν τη βρίσκουν χρήσιμη ή ευχάριστη. Εδώ ορισμένες τέτοιες εφαρμογές:
+
 →[ skyfeed.app](https://skyfeed.app/) — Build feeds and lists (με το[ haarp.blakeslabs.com](https://haarp.blakeslabs.com/) μπορείτε να βλέπετε ποιες παραμέτρους περιέχει ο αλγόριθμος ενός skyfeed)
+
 →[ graze.social](https://www.graze.social/) — Design, deploy, and optimize your custom algorithms on Bluesky, with no code.
+
 →[ blueskyfeedcreator.com](https://blueskyfeedcreator.com/) — Create your own Bluesky Feeds Quickly, no coding knowledge required.
 [Εδώ](https://www.youtube.com/watch?v=wRu0u7qpoTw) ένα video guide για feed generation μέσω του skyfeed.app
 
@@ -577,93 +598,142 @@ _Screenshot από το interface του feed generator skyfeed.app_
 **Generic**
 
 →[ bsky.social/about](https://bsky.social/about) — BlueSky website
+
 →[ bsky.social/about/faq](https://bsky.social/about/faq) — BlueSky FAQ
+
 →[ atproto.com](https://atproto.com/) — AT Protocol website
+
 →[ github.com/bluesky-social](https://github.com/bluesky-social) — To GitHub του BlueSky
+
 →[ mackuba.eu/2024/02/21/bluesky-guide](https://mackuba.eu/2024/02/21/bluesky-guide/) — A complete guide to BlueSky
 Directories
+
 →[ blueskydirectory.com](https://blueskydirectory.com/) — The Ultimate Directory of tools and applications for Bluesky (clients, feeds, labelers, lists, starter packs, verifiers, utilities, migration, news, metrics)
+
 →[ bskyinfo.com](https://www.bskyinfo.com/) — Ένα ακόμη directory: Find everything you need to enhance your Bluesky experience
+
 →[ github.com/fishttp/awesome-bluesky](https://github.com/fishttp/awesome-bluesky?tab=readme-ov-file) — Κι άλλο directory με καλούδια
+
 →[ docs.bsky.app/showcase](https://docs.bsky.app/showcase) — Community projects built on the Bluesky API
+
 →[ github.com/Scarlett-W3/Bluesky-Guide-GR](https://github.com/Scarlett-W3/Bluesky-Guide-GR/blob/main/resources.md)  —  Ένα ελληνικό directory
 
 **Χρήσιμα**
 
- →[ bsky-follow-finder.theo.io](https://bsky-follow-finder.theo.io/) —  Accounts followed by lots of the accounts you follow but not by you
+→[ bsky-follow-finder.theo.io](https://bsky-follow-finder.theo.io/) —  Accounts followed by lots of the accounts you follow but not by you
+
 →[ clearsky.app](https://clearsky.app/) — Find out who blocked you and the lists you’re on
+
 →[ Bridgy Fed for the fediverse](https://bsky.app/profile/did:plc:xbifsywyv5pka5jlknhv5yv3)  —  Follow[ @ap.brid.gy](https://bsky.app/profile/did:plc:xbifsywyv5pka5jlknhv5yv3) to bridge your Bluesky account to the fediverse
+
 →[ goodfeeds.co](https://goodfeeds.co/) — Feeds με σειρά δημοφιλίας
+
 →[ vqv.app](https://vqv.app/) — Top 500 BlueSky Profiles
+
 →[ Ακροδεξιοί και trolls](https://bsky.app/profile/ekstaticx.bsky.social/lists/3lb63iik5rr26)  — Λίστα με τα γνωστούς-άγνωστους από το X λογαριασμούς κομματικών στρατιωτών, trolls, ακροδεξιών κλπ που πιθανότα θα θελήσετε να μπλοκάρετε. Προσοχή: Η λίστα τηρείται σύμφωνα με την υποκειμενική κρίση του δημιουργού της (όχι εγώ). Μην τους μπλοκάρετε συλλήβδην αλλά αντιθέτως επιλέξτε από τη δεξαμενή κατά τη δική σας κρίση και μόνο εάν το επιθυμείτε.
 
 **Feed Builders**
 
 →[ skyfeed.app](https://skyfeed.app/) — Build feeds and lists (με το[ haarp.blakeslabs.com](https://haarp.blakeslabs.com/) μπορείτε να βλέπετε ποιες παραμέτρους περιέχει ο αλγόριθμος ενός skyfeed)
+
 →[ graze.social](https://www.graze.social/) — Design, deploy, and optimize your custom algorithms on Bluesky, with no code.
+
 →[ blueskyfeedcreator.com](https://blueskyfeedcreator.com/) — Create your own Bluesky Feeds Quickly, no coding knowledge required.
 
 **Utilities**
+
 →[ sky-follower-bridge.dev/get-started.html](https://www.sky-follower-bridge.dev/get-started.html)  —  Find and follow your 𝕏 (Twitter) connections on Bluesky
+
 →[ nws-bot.us/bskyStarterPack.php](https://nws-bot.us/bskyStarterPack.php) — Convert, migrate, merge, import etc (ie. Convert a Starter Pack to a List)
+
 →[ blueark.app](https://blueark.app/) — To import tweets from X
+
 →[ poll.blue/post](https://poll.blue/post) — Polls
+
 →[ down.blue](https://down.blue/) — Download videos from Bluesky
+
 →[ blockenheimer.click](https://blockenheimer.click/) — Quickly block/mute users who liked or reshared any post
+
 →[ imgbb.com](http://imgbb.com/) — αν θέλετε να στείλετε εικόνες σε dm
+
 →[ handles.notx.blue](https://handles.notx.blue/) — Directory with available options to change your @ handle on BlueSky
+
 →[ bskyviewer.github.io](https://bskyviewer.github.io/) — Δείτε τα posts, shares, likes, follows και τα blocks οποιουδήποτε χρήστη
+
 →[ skeetbeaver.pages.dev](https://skeetbeaver.pages.dev/) —  Analysis facilitator of publicly available information retrived from the Bluesky API
 
 **Metrics για το BlueSky**
 
 →[ bsky-users.theo.io](https://bsky-users.theo.io/) —  Τotal BlueSky users
+
 →[ bsky.jazco.dev/stats](https://bsky.jazco.dev/stats)  —  BlueSky stats
+
 →[ bskycharts.edavis.dev/edavis.dev/bskycharts.edavis.dev](https://bskycharts.edavis.dev/edavis.dev/bskycharts.edavis.dev/index.html#bluesky) —  BlueSky activity
+
 →[ twexit.nl](https://twexit.nl/) — BlueSky stats αλλά και για accounts ή κατά γλώσσα
+
 →[ downdetector.com/status/bluesky](https://downdetector.com/status/bluesky/) — BlueSky downtime
+
 →[ flo-bit.dev/bluesky-visualizers/emotions](https://flo-bit.dev/bluesky-visualizers/emotions) —  Real-time emotion on BlueSky
+
 →[ flo-bit.dev/bluesky-visualizers](https://flo-bit.dev/bluesky-visualizers/)  —  BlueSky visualizers
 
 **Analytics για τους χρήστες**
 
 →[ blueview.app](https://blueview.app/) — My stats (full)
+
 →[ blueskycounter.com](https://blueskycounter.com/) — My stats (brief)
-Άλλοι clients για το BlueSky
+
+**Άλλοι clients για το BlueSky**
+
 →[ deck.blue](https://deck.blue/)  —  The Tweetdeck for Bluesky
+
 →[ skeetdeck.pages.dev](https://skeetdeck.pages.dev/) — Άλλο ένα Tweetdeck για το BlueSky πολύ πιο ελαφρύ
+
 →[ graysky.app](https://graysky.app/) — A sleek, dark-themed client to use as an alternative to the standard Bsky app
 
 **Trending**
 
 →[ flo-bit.dev/bluesky-trending/el](https://flo-bit.dev/bluesky-trending/el) — Trending hashtags του ελληνόφωνου BlueSky
+
 →[ flo-bit.dev/bluesky-trending/en](https://flo-bit.dev/bluesky-trending/en) — Trending hashtags του αγγλόφωνου BlueSky (και άλλων γλωσσών)
 
 **Block Lists**
 
 Λίστες με τα γνωστούς-άγνωστους από το X λογαριασμούς κομματικών στρατιωτών, trolls, ακροδεξιών κλπ που πιθανότα θα θελήσετε να μπλοκάρετε. Προσοχή! Οι λίστες τηρούνται σύμφωνα με την υποκειμενική κρίση των δημιουργών της και δεν παρατίθενται για συλλήβδην μπλοκάρισμα. Αντιθέτως, εάν και μόνο εάν το επιθυμείτε, επιλέξτε από τις δεξαμενές κατά τη δική σας κρίση:
+
 →[ Ακροδεξιοί και trolls](https://bsky.app/profile/ekstaticx.bsky.social/lists/3lb63iik5rr26)
+
 →[ The ultimate block list](https://bsky.app/profile/bastard1312.bsky.social/lists/3lbadjz7uj622)
 
 **Labels & Labellers**
 
 →[ blueskydirectory.com/labelers/all](https://blueskydirectory.com/labelers/all) — Directory με τους διαθέσιμους έως τώρα Labellers
+
 →[ github.com/bluesky-social/ozone](https://github.com/bluesky-social/ozone) — Το open-source software του BlueSky για όποιον θέλει να δοκιμάσει την τύχη του ως Labeller
+
 →[ blue.mackuba.eu/scanner](https://blue.mackuba.eu/scanner) — View labelers of a profile
 
 **Other apps on AP protocol**
 
- →[ WhiteWind](https://whtwnd.com/)  —  Blogging
- →[ Frontpage](https://frontpage.fyi/)  —  Web forum
- →[ Smoke Signal](https://smokesignal.events/)  —  Events app
- →[ Bluecast](https://bluecast.app/)  —  Audio app
+→[ WhiteWind](https://whtwnd.com/)  —  Blogging
+
+→[ Frontpage](https://frontpage.fyi/)  —  Web forum
+
+→[ Smoke Signal](https://smokesignal.events/)  —  Events app
+
+→[ Bluecast](https://bluecast.app/)  —  Audio app
 
 **Συνεντεύξεις από BlueSky Team**
 
- →[ How the Open Social Web Will Change Everything, with Bluesky’s Jay Graber](https://www.youtube.com/watch?v=s5t427SRkvk)
+→[ How the Open Social Web Will Change Everything, with Bluesky’s Jay Graber](https://www.youtube.com/watch?v=s5t427SRkvk)
+
 →[ Dan Abramov on Working at Bluesky, React, and the Social Internet](https://youtu.be/HEYnzSDOntk?si=NONoAT_2SX9TyC1-)
+
 →[ Bluesky’s Rose Wang on Subscriptions, Creator Monetization, and More](https://www.youtube.com/watch?v=GxgTgEgwAiY)
+
 →[ Jay Graber: Can Bluesky Save Social Media?](https://www.youtube.com/watch?v=9DVzJh88LYI&t=363s)
+
 →[ Bluesky Q&A w/ CTO Paul Frazee and COO Rose Wang](https://www.youtube.com/watch?v=YwCpGaFG1f4)
 
 ### 3.1.7  —  Χρήσιμες Οδηγίες
