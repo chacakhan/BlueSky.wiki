@@ -1,0 +1,5 @@
+✍ ️Ο Chaca-Khan είναι μια ψευδώνυμη persona που βρίσκεται αδιάλειπτα online από το 2005. Πίσω από αυτήν υπάρχει, obviously, ένας αληθινός άνθρωπος που βρίσκεται online από τα late 90s. Στο X (πρώην Twitter) βρίσκομαι [εδώ](https://x.com/chacakhan) αλλά καλύτερα αναζητήστε με στο BlueSky όπου κυρίως είμαι πλέον ενεργός: [@chacakhan.bsky.social](https://bsky.app/profile/chacakhan.bsky.social).
+
+♻️ Το παρόν άρθρο θα ανανεώνεται διαρκώς. Διατίθεται ελεύθερα προς αναδημοσίευση υπό τον όρο της αναφοράς [του συγγραφέως](https://bsky.app/profile/chacakhan.bsky.social) του καθώς και του [link προς την πηγή](https://github.com/chacakhan/BlueSky/wiki/%CE%9F-%CF%80%CE%BB%CE%AE%CF%81%CE%B7%CF%82-%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF-BlueSky:-%CE%88%CE%BD%CE%B1-%CE%BD%CE%AD%CE%BF-%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CE%B3%CE%BC%CE%B1-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-social-media;).
+
+📩 DM for media inquiries.
