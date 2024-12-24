@@ -52,7 +52,7 @@ Looking for ways to abdicate the obligation to obey such demands that exposed it
 ### 1.2.2 — Autonomy and founding of BlueSky
 As Elon Musk already covets Twitter,[ Bluesky makes sure to become autonomous (2021)](https://bsky.social/about/blog/2-7-2022-overview) and then -and before the acquisition proceeds in 2022-[ Bluesky is founded as a Public Benefit Ltd](https://twitter.com/bluesky/status/1518707599843028992) with CEO Jay Graber, a person about whom we will talk in great detail later who Jack Dorsey himself had appointed in 2021 to lead the effort. He would simply retain a seat on the board.
 
-##1.3 — Elon Musk's Twitter Takeover and Transformation into X
+## 1.3 — Elon Musk's Twitter Takeover and Transformation into X
 
 ### 1.3.1 — Rapprochement, vacillation and takeover
 
