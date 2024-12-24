@@ -22,7 +22,11 @@ _**From openness and innovation to oligarchy and control**_
 
 The basic idea [[in the distant 2006](https://x.com/JonErlichman/status/1767897498658443309)](https://x.com/JonErlichman/status/1767897498658443309) was the creation of a simple communication tool through messages that are posted and displayed in real-time publicly on the web. As open wifi and much more 3G were not yet sufficiently widespread, the prediction was that messages could be sent even while the sender is offline via SMS - hence the limit of 140 characters for which it was to become famous.
 
-...
+### 1.1.2 — Success
+
+📽️ VIDEO: [Al Jazeera report on Twitter, 2011](https://www.youtube.com/watch?v=Hwpj9FIBnt4)
+
+Twitter gained interest thanks to this very concise and direct nature of the communication it offered, and very quickly developed into a critical platform for information, politics, diplomacy and movements globally that a few years later would be priced at $44b. Its open nature and the ability to connect and interact it provided gave voice to ordinary people and enabled the exchange of ideas and information on an unprecedented scale. Many have aptly drawn the parallel that Twitter is to the web what the nervous system is to the body. It transmits information in real time, interconnects information, people and communities with links such as neurons, accelerates the diffusion of knowledge and responds directly to stimuli and needs, while through the constant collaboration for the curation and filtering of its overall content, it cultivates a collective intelligence that shapes public debate and highlights a dynamic,  global picture of reality. It's just like that.
 
 ### 1.1.3 — The challenges
 
@@ -30,19 +34,31 @@ The basic idea [[in the distant 2006](https://x.com/JonErlichman/status/17678974
 
 For years the platform operated with a decentralized philosophy allowing access to its data through open APIs giving developers the ability to create tools and services around it. However, as it gained an increasingly central role in the public sphere and Twitter grew uncontrollably, the challenges to its viability began to affect its orientation. In 2013 it enters the stock market adopting the successful model of advertising for facebook and google and proceeds to a series of changes that mark the beginning of a shift away from the open philosophy that characterized it.
 
-...
+### 1.1.4 — Moving away from one's open identity
 
-## 1.2 — Twitter founds BlueSky
+📽️ VIDEO: [CBS report on the fall in Twitter shares](https://www.youtube.com/watch?v=1Jb6PpclVBI)
 
-📲 TWEET: [[Jack Dorsey, as CEO of Twitter, announces the launch of the BlueSky project](https://twitter.com/jack/status/1204766078468911106)](https://twitter.com/jack/status/1204766078468911106)
+This development was not only the result of profitability-related decisions but also pressures to address challenges to security, disinformation and abuse of the platform and its resources as a whole. But the closure of the ecosystem and Twitter's increasingly centralized structure altered the original identity of the decentralized, open tool that prioritized empowering civil society.
 
-Within this context, and because of its great influence, Twitter receives increasingly frequent requests from governments to censor content that is displeasing to them or even to cease its activity for as long as national political crises that affect them were raging.
+##1.2 — Twitter founds BlueSky
 
-### 1.2.1 — Twitter's motivation for starting the BlueSky project
+📲 TWEET: [Jack Dorsey, CEO of Twiiter, announces launch of BlueSky project](https://twitter.com/jack/status/1204766078468911106)
 
-Seeking ways to renounce the obligation to obey such requests that exposed it in the eyes of its public, [[Jack Dorsey starts Bluesky](https://x.com/jack/status/1204766078468911106)](https://x.com/jack/status/1204766078468911106), an R&D project within Twitter that would explore the prospect of creating an underlying open social media protocol where no company or government would be in a position to control. Twitter would then come to fit on it as a simple client washing its hands.
+In this context, and due to its great influence, Twitter is increasingly receiving requests from governments to censor content disliked by them or to cease its activity for as long as national political crises affect them.
 
-...
+### 1.2.1 — Twitter's motivation for launching the BlueSky project
+Looking for ways to abdicate the obligation to obey such demands that exposed it in the eyes of his audience,[Jack Dorsey launches Bluesky](https://x.com/jack/status/1204766078468911106), an R&D project within Twitter that would explore the prospect of creating an underlying open social media protocol that no company or government would be able to control. Twitter would then come to snap at him as a mere client washing his hands.
+
+### 1.2.2 — Autonomy and founding of BlueSky
+As Elon Musk already covets Twitter,[ Bluesky makes sure to become autonomous (2021)](https://bsky.social/about/blog/2-7-2022-overview) and then -and before the acquisition proceeds in 2022-[ Bluesky is founded as a Public Benefit Ltd](https://twitter.com/bluesky/status/1518707599843028992) with CEO Jay Graber, a person about whom we will talk in great detail later who Jack Dorsey himself had appointed in 2021 to lead the effort. He would simply retain a seat on the board.
+
+##1.3 — Elon Musk's Twitter Takeover and Transformation into X
+
+### 1.3.1 — Rapprochement, vacillation and takeover
+
+📽️ VIDEO: [Elon Musk in an interview with FOX News](https://www.youtube.com/watch?v=JikteM9YmNA)
+
+In January 2022, the richest man on earth, Elon Musk, begins buying Twitter shares, gradually increasing his stake until he becomes the company's largest shareholder (9.1%), when he makes an unsolicited takeover bid for $44 billion, which he described as "a move to protect free speech threatened by management decisions biased in favor of systemic speech." Twitter's board of directors initially adopts the well-known "poison pill" strategy in the listed business. It allows existing shareholders to buy additional shares at a significant discount in order to weaken Elon Musk's stake and resist what they perceived as a hostile takeover. Despite this, and after a period of negotiations, public wrangling, legal battles and vacillations, Elon Musk finally reaches a deal (April 2022) and officially acquires ownership of Twitter (October 2022).
 
 ### 1.3.2 — First moves of the new leadership
 
@@ -78,9 +94,10 @@ Even more alarmingly, Elon Musk is making changes to the social engineering of t
 
 * The last remaining third-party clients such as Tweetdeck, Twitterrific and Tweetbot are also abolished.
 
-...
+* Available for premium subscribers is the chatbot Grok, a tool that competes with ChatGPT which, among other things, provides the ability to generate fake images. Recently, in a desperate move to overcome BlueSky's competition, X made Grok available to all users for free, thus intensifying the risks of a mass embrace of fake culture.
+* Block properties change. Now all users can see the posts of everyone, even those who have blocked them, without only being able to interact with them.
 
-As a culmination of all these changes, in the summer of 2023 Elon Musk proceeds to rebrand Twitter to 𝕏 while shortly after he also changes the domain name. Twitter is no more.
+As a culmination of all these changes, in the summer of 2023, Elon Musk proceeds to rebrand Twitter to X and shortly after changes the domain name. Twitter is no more. 
 
 ### 1.3.4 — The environment that is forming in 𝕏 causes discomfort
 
@@ -198,7 +215,11 @@ For further customization, Feed Generators create specialized content streams. S
 
 Finally, the user opens the BlueSky application (or some other application based on the AT Protocol). The application requests from the App View the streams that the user has chosen taking into account their choices for content filtering and displays them.
 
-...
+### 2.1.4 AT Protocol ≠ BlueSky Social PBC ≠ BlueSky App
+
+📽️ VIDEO: [Dan Amramov, front-end dev of BlueSky explains (15:50) the decentralized architecture of the System](https://www.youtube.com/watch?time_continue=949)
+
+In conclusion, and the important thing to keep in mind is that different components are involved in this complex data path, which do not necessarily need to be controlled by BlueSky, precisely because each one maintains its autonomy and at the same time interoperates with all the others. In other words, BlueSky may have founded the Protocol and controls -for now at least- each of its components in order to offer the final service, but very soon many more can adopt it (as they already do) by building on ATmosphere (sic) new services or alternatives to BlueSky App clients. If it chooses, over time BlueSky can only keep the BlueSky app.
 
 ## 2.2 — The Establishment and Evolution of BLUESKY
 
@@ -242,11 +263,21 @@ Bluesky opens registrations for the general public on February 6, 2024, exactly 
 
 On May 4, 2024, Jack Dorsey - who had started and initially funded the related research initiative - resigns from the board of directors of Bluesky Social, disagreeing with the structure that the company is forming and the introduction of moderation tools in the AT Protocol.
 
-...
+**August 2024 — Explosion of Brazilian users**
 
-**December 2024—Currently**
+After Elon Musk refused to appoint a legal representative in obedience to the relevant decision of its Supreme Court, Brazil imposes a ban on X in the country, resulting in BlueSky adding 4 million users in just 2 weeks. Shortly thereafter, Bluesky announces that it has reached 10 million users.
 
-At the moment BlueSky has ~25 million users which is equivalent to ~8.3% of X's active users.
+**October 2024 — Changes to X**
+
+Following changes to the X block feature and Terms of Use that would allow AI tools to use the content it hosts, over 1.2 million users joined Bluesky within 2 days. By the end of the month, Bluesky Social announced that it had reached 13 million users.
+
+**November 2024 — U.S. elections**
+
+In the weeks following the US presidential election held on November 5, 2024, millions of Twitter users from the US, Great Britain, and Canada flocked to Bluesky. By November 13, Bluesky had reached 15 million users, increasing its user base by about 1 million users per day. On November 19, Bluesky officially surpassed 20 million users, thereby increasing its user base in 3 months. With this surge in users, Bluesky faced technical challenges, but very quickly strengthened its technical infrastructure to better manage the increased traffic.
+
+**December 2024 — Currently**
+
+BlueSky currently has ~25 million users which equates to ~8.3% of X's active users.
 
 ## 2.3 — The Characteristics of the BLUESKY App
 
@@ -646,3 +677,49 @@ Indicatively, below are some of the media, public figures and institutional bodi
 ## 3.2 — What To Do?
 
 As another Lenin, in this section I will simply capture my opinion and some thoughts. I say this so that it is clear.
+
+### 3.2.1 — Importance for civil society
+
+It is my belief that BlueSky is a spectacularly better Twitter from every possible angle in relation to X – perhaps yours too if you have reached this point reading what preceded. And it is still my belief that the function of a Twitter for a society is extremely important and absolutely critical - even though, unlike other platforms, it neither addresses nor could it concern the entire population. It is my belief finally that on X this function tends to be lost in the mire and noise and that everything indicates that this situation is irreversible and will only worsen.
+
+### 3.2.2 — Critical mass and added value
+
+These are the reasons why I believe that if a large part of the activity on X moved to BlueSky this would be not only important but truly great. But isn’t it enough for you that you are satisfied with your own decision to come to BlueSky? Why do you bother trying to convince others too? It’s a free world! It’s not like that. This is not about proselytizing but about pure utilitarianism.
+
+Social networks belong par excellence to the category of those goods that, according to economic theory, are characterized by the so-called **network effect** - the more users use them, the more their use value increases for each user individually. This is because as the user base grows, both the total available and increasingly specialized content increases. And secondly, the relationships and interactions between users increase. The combination of these two parameters is what allows increasingly higher quality content to emerge from the collective filtering of the whole and indeed for every taste.
+
+### 3.2.3 — Momentum and risk of abandonment
+
+In addition, there is another reason which responds to the followers of the position "whatever is meant to happen will happen". Goods based on the network effect run the risk in the initial stages that a large part of their user base will abandon them precisely because their use value is not yet sufficiently rewarding. In the case of BlueSky, we are currently going through a period of -expected- decline in the hyperactivity of the first days of mass entry. However, this is always a fire that if you don't feed it, it risks going out - even though everyone expects a new mass wave of entry during the days of Trump's taking office on January 20.
+
+### 3.2.4. — Leveraging movement
+
+According to the above, therefore, the momentum needs both maintenance and further development. The bet now lies on the one hand in the persistence of BlueSky users and on the other hand in the mobilization of enough X users so that Bsky can reach a **critical mass** that will unlock its agreed added value, creating a richer experience for all of us and to avert the risk that the momentum will be lost which in turn will avert the risk of disrepute and oblivion. Personally, therefore, I am an advocate of the view that we should individually, and why not with organized coordinated actions, attempt to leverage the migration of more users from X.
+
+### 3.2.5 — Do we aspire to the extermination of X?
+
+Do I want or believe that X can die? No, that won't happen. X will continue to exist and as a large network - much larger than Trump's Truth which I also want to remind you exists. Personally at this stage I'm not even talking about deleting accounts on X. This, on the one hand, should not happen because then you risk someone else taking your username and tarnishing your reputation. On the other hand, and more importantly, I am convinced that during the move there will be a transition period where one will step on both boats as most BlueSky users do now. And finally, ironically enough, it is X that will help encourage its abandonment.
+
+### 3.2.6 — Sharing is caring
+
+We should remember how we ended up on BlueSky. Didn't we end up there precisely because we saw a related buzz on X that while we didn't know about it that's how we learned about it? Didn't we then see more accounts and especially those we value the most talking about it and that's what finally convinced us to try it? So, perhaps, we should also contribute to this exact social engineering. Therefore, I believe it would be very useful if, during our presence on X, we took care to refer to Bsky, our presence on it, and the encouragement in this direction. In any way that everyone thinks is best. Below, I have collected some such methods that can form the basis of a discussion or, why not, the basis of a more organized and coordinated action.
+
+### 3.3 — Epilogue
+
+📲 TWEET: [[Post στο BlueSky: "The deep goal of bluesky is to decentralize the social internet so that every individual controls their experience of it rather than having it be controlled by 5 random billionaires. Everyone thinks they signed up for a demuskified twitter...we actually signed an exciting and bizarre experiment."](https://bsky.app/profile/did:plc:kqbyr4gqt6p2l57htlsa4nha/post/3lcfzecynzk22?ref_src=embed&ref_url=https%253A%252F%252Fcdn.embedly.com%252Fwidgets%252Fmedia.html)](https://bsky.app/profile/did:plc:kqbyr4gqt6p2l57htlsa4nha/post/3lcfzecynzk22?ref_src=embed&ref_url=https%253A%252F%252Fcdn.embedly.com%252Fwidgets%252Fmedia.html)
+
+### 3.3.1 — The impact of social media
+
+Social media not only occupies the dominant share of our online activity but is now one of the most powerful factors shaping our societies and our personality. They largely determine the dominant culture and norms, but more importantly, they deeply affect the way we communicate, relate, get informed, form opinions, develop our economic activity, form our identities, and value codes. Ultimately, they influence the way we perceive the world around us and our place in it.
+
+### 3.3.2 — BlueSky stirs the stagnant waters of the industry
+
+Despite its powerful position and the disruptive change it has brought to the world, the social media industry has not shown the slightest significant innovation in the last 10 or more years. The model of domination of closed, vertical, opaque and often toxic platforms-colossi seemed unshakable and very convenient. In this landscape and in just a few months of public presence, BlueSky has managed to stir these stagnant waters as it proposes a radically different paradigm based on open protocols and decentralized architecture, essentially renouncing a large part of the responsibility and control that is assigned to the users themselves.
+
+### 3.3.3 — Enthusiastic reception
+
+The power of Bluesky lies precisely in this inherent conception and in its constitution in a way that gives users the tools to shape their own experience - whether it is the control of the content they see, the selection of algorithms that suit them or the management of their privacy. This is why the communities of technologists, journalists, scientists, followed by members of civil society and other individual users are flowing in, sometimes at a torrential and sometimes at a more moderate pace, with an enthusiastic and for a long time lost playful and experimental mood giving the platform its first vital breath.
+
+### 3.3.4 — Challenges
+
+Will BlueSky manage to remain true to the expectations of the community, finding a sustainable economic model without succumbing to the sirens of the market as it proclaims? Will it be able to maintain its momentum and be adopted by a critical mass of users so that it emerges as a space with added value? Who will inhabit it, how will they use it and what dynamics will emerge? All of these are a series of challenges that will be answered in the near future. BlueSky is an experiment that may significantly affect the future of social media, but its course and direction will depend largely on our participation and the character of our contribution.
