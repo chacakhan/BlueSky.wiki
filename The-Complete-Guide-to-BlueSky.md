@@ -530,7 +530,7 @@ Press the Settings tab and carefully go through all the tabs one by one. Below I
 
 **Languages**
 
-In the App Language tab you define the language of the Bsky interface. For the time being there is no Greek, but I know that the community is working so that this will soon be an option. In the Content Languages tab you should definitely define the languages you read. If you don't, then in many parts of your experience you may, for example, see popular posts in Korean. Also, if you omit to add Greek then you will very rarely see Greek posts in these places. While if you only add Greek and omit English you will have only a Greek-speaking experience and you will be cut off from the rest of the world. At the same time, don't neglect the following: Go to New Post as if you were going to post. Bottom right, set Greek as the language you are informing the system you are using in your posts. In this way your posts will be included in the results of those who have added Greek as a content language option as we saw above. This setting remains until you change it - for example if you once make a post in English that you want to be included in the results of those who have chosen English as the content language e.g. to users who are not Greek.
+In the App Language tab you define the language of the Bsky interface. In the Content Languages tab you should definitely define the languages you read (let's say your mother tongue is Greek). If you don't, then in many parts of your experience you may, for example, see popular posts in Korean. Also, if you omit to add Greek then you will very rarely see Greek posts in these places. While if you only add Greek and omit English you will have only a Greek-speaking experience and you will be cut off from the rest of the world. At the same time, don't neglect the following: Go to New Post as if you were going to post. Bottom right, set Greek as the language you are informing the system you are using in your posts. In this way your posts will be included in the results of those who have added Greek as a content language option as we saw above. This setting remains until you change it - for example if you once make a post in English that you want to be included in the results of those who have chosen English as the content language e.g. to users who are not Greek.
 
 **Content and Media**
 
@@ -553,14 +553,6 @@ It is generally a good idea to proceed with creating a network of contacts after
 Find as a starting point at least one account you know & trust (e.g. [[mine](https://bsky.app/profile/chacakhan.bsky.social)](https://bsky.app/profile/chacakhan.bsky.social)) and look at the follows he does for other such. Continue in the same way.
 
 **Lists**
-
-Another great way to discover interesting accounts is through lists that other users have compiled and that you can find in the relevant tab on their profile. You can either follow the feed they generate ("pin to home" to save them) or by clicking on their about you can see the accounts they include. For your convenience, here are some suggested ones from me:
-→ [[Greek Media](https://bsky.app/profile/chacakhan.bsky.social/lists/3lcycha4fqf2p)](https://bsky.app/profile/chacakhan.bsky.social/lists/3lcycha4fqf2p) — Greek news outlets with a news feed
-→ [[Greek Journos](https://bsky.app/profile/chacakhan.bsky.social/lists/3lb7vfztptr2g)](https://bsky.app/profile/chacakhan.bsky.social/lists/3lb7vfztptr2g) — Greek journalists, analysts and investigative journalism organizations
-→ [[World News](https://bsky.app/profile/chacakhan.bsky.social/lists/3lb7spuo4hw2c)](https://bsky.app/profile/chacakhan.bsky.social/lists/3lb7spuo4hw2c) — International media, journalists, analysts
-→ [[Veterans of the blogs](https://bsky.app/profile/chacakhan.bsky.social/lists/3lbselxpnrw2p)](https://bsky.app/profile/chacakhan.bsky.social/lists/3lbselxpnrw2p) — Greek-speaking accounts that have been around for about 20 years
-
-**Other ways**
 →[[vqv.app](https://vqv.app/)](https://vqv.app/) — Top 500 BlueSky Profiles
 
 ### 3.1.4 — Find feeds
@@ -583,17 +575,6 @@ In the main sidebar on the left, click the "# Feeds" tab. In this space you find
 → [[Official Orgs](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetjx6nggi6)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetjx6nggi6) —Posts from international institutions, parties, politicians
 → [[💻7d](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7pzrsa46s)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7pzrsa46s) — The most popular technology articles of the week
 → [[Gift Articles](https://bsky.app/profile/davidsacerdote.bsky.social/feed/aaaixbb5liqbu)](https://bsky.app/profile/davidsacerdote.bsky.social/feed/aaaixbb5liqbu) —Posts with links to articles that are normally behind paywalls
-
-**Feeds of Greek Interest**
-→ [[Greek Media](https://bsky.app/profile/chacakhan.bsky.social/feed/aaanwl57igwhu)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaanwl57igwhu) — Posts of Greek media with news feed
-→ [[Greek Journos](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaejajqinbiu)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaejajqinbiu) — Posts of Greek journalists, analysts and investigative journalism organisations
-→ [[🇬🇷Best12h](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7wrst7scm)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaag7wrst7scm) — The most shared Greek-language posts of the 12-hour period
-→ [[Greek: What’s Hot 🔥](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamjuxoetdwg)](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamjuxoetdwg) —The most liked Greek-language posts of the 12-hour period
-→ [[Greek Newskies](https://bsky.app/profile/newskies.flicknow.xyz/feed/newskie-el)](https://bsky.app/profile/newskies.flicknow.xyz/feed/newskie-el) — First posts of Greek-speaking accounts as they are published
-→ [[Greek Politics](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetitqt5gkk)](https://bsky.app/profile/chacakhan.bsky.social/feed/aaaetitqt5gkk) — Posts of Greek parties, institutions, politicians
-→ [[🇬🇷❓️ Questions](https://bsky.app/profile/scarlett-w3.bsky.social/feed/aaai7onlrewyo)](https://bsky.app/profile/scarlett-w3.bsky.social/feed/aaai7onlrewyo) — Posts in Greek that include some form of question
-→ [[Love](https://bsky.app/profile/idiotypos.bsky.social/feed/aaanvgmytsun6)](https://bsky.app/profile/idiotypos.bsky.social/feed/aaanvgmytsun6) — Posts in [Greek](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamta7e2tnbw) that refer to Love
-→ [Greek](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamta7e2tnbw) — All posts in Greek as they are published
 
 **Creative Feeds**
 → [[One-Liners](https://bsky.app/profile/retr0.id/feed/aaajaamvmcjey)](https://bsky.app/profile/retr0.id/feed/aaajaamvmcjey) — Recent posts with impact that are small in size and succinct
