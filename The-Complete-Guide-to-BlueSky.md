@@ -1,4 +1,4 @@
-# A New Paradigm for Social Media?
+_**A New Paradigm for Social Media?**_
 
 **SUMMARY**
 
