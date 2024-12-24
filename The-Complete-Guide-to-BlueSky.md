@@ -637,23 +637,19 @@ Indicatively, below are some of the media, public figures and institutional bodi
 
 **Media**
 
-🌍: Reuters • Associated Press • AFP • CNN • Finacial Times • Washington Post • Bloomberg • New York Times • AlJazeera • Guardian • Politico • El Pais • Le Monde • Wall Street Journal • Economist • Atlantic • Axios • Sky news • Foreign Policy • NewsWeek • Nation • France24 • Liberation • Euractiv • Euronews etc.
-🇬🇷: Kathimerini • To Vima • News247 • SKAI • iefimerida • Documento • LIFO • Flash • Meteo • Gazzetta etc., but also many journalists such as G. Souliotis • T. Telloglou • K. Vaxevanis • N. Koukakis • E. Triantafyllou • N. Stamouli • M. Stevi • N. Gatopoulos • G. Avgeropoulos • X. Kounalaki • A. Hatzistefanou • G. Lialios • M. Psara, Th. Hondogiannos • P. Mandravelis • N. Sverkos • A. Dimokidis • K. Zafiropoulos • Th. Papaioannou • S. Tsagarousianos • G. Evgenidis • P. Karvounopoulos etc.
+Reuters • Associated Press • AFP • CNN • Finacial Times • Washington Post • Bloomberg • New York Times • AlJazeera • Guardian • Politico • El Pais • Le Monde • Wall Street Journal • Economist • Atlantic • Axios • Sky news • Foreign Policy • NewsWeek • Nation • France24 • Liberation • Euractiv • Euronews etc.
 
 **Independent journalistic organizations**
 
-🌍: Bureau of Investigative Journalism, Intercept, Lighthouse Reports, Bellingcat, Reporters Without Borders, ProPublica
-🇬🇷: InsideStory • Reporters United • Solomon • Macropolis • Greece in Figures • Fact Review • FYI news • Ellinika Hoaxes • OmniaTV etc.
+Bureau of Investigative Journalism, Intercept, Lighthouse Reports, Bellingcat, Reporters Without Borders, ProPublica
 
 **Political Figures & organizations**
 
-🌍: European Commission • EU Council • Antonio Costa (President of European Council) • Ursula von der Leyen (President of European Commission) • House of Commons • Bundestang • German MFA • Olaf Scholz (German PM) • Donald Tusk (Poland PM) • Lula (Brazil PM) • Evika Silina (Latvia PM) • Kristen Michal (Estonia PM) • Greens (EU Group) • EPP (EU Group) • Renew Europe (EU Group) • The Left (EU Group) • S&D (EU Group) • Jeremy Corbyn • Alexandria Ocasio-Cortez • Bernie Sanders • many Congressmen, Congresswomen & Senators, etc.
-🇬🇷: A. Haritsis • G. Varoufakis • P. Kokkalis • N. Tsafos • A. Patelis • Nea Aristera • G. Sakellaridis • G. Stathakis • Volt Greece • Eteron • Ch. Dermetzopoulos • G. Karameros • G. Katrougalos • E. Achtsioglou • P. Perka • D. Oikonomou etc.
+European Commission • EU Council • Antonio Costa (President of European Council) • Ursula von der Leyen (President of European Commission) • House of Commons • Bundestang • German MFA • Olaf Scholz (German PM) • Donald Tusk (Poland PM) • Lula (Brazil PM) • Evika Silina (Latvia PM) • Kristen Michal (Estonia PM) • Greens (EU Group) • EPP (EU Group) • Renew Europe (EU Group) • The Left (EU Group) • S&D (EU Group) • Jeremy Corbyn • Alexandria Ocasio-Cortez • Bernie Sanders • many Congressmen, Congresswomen & Senators, etc.
 
 **Institutional bodies**
 
-🌍: United Nations • World Health Organization • Pope Francis • UNESCO • Human Rights Watch • UNICEF • Transparency International • Doctors Without Borders • UNHCR • International Energy Agency • European Investment Bank • Interpol • Pew Research Center, etc.
-🇬🇷: -
+United Nations • World Health Organization • Pope Francis • UNESCO • Human Rights Watch • UNICEF • Transparency International • Doctors Without Borders • UNHCR • International Energy Agency • European Investment Bank • Interpol • Pew Research Center, etc.
 
 ## 3.2 — What To Do?
 
