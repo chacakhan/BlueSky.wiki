@@ -40,7 +40,7 @@ For years the platform operated with a decentralized philosophy allowing access 
 
 This development was not only the result of profitability-related decisions but also pressures to address challenges to security, disinformation and abuse of the platform and its resources as a whole. But the closure of the ecosystem and Twitter's increasingly centralized structure altered the original identity of the decentralized, open tool that prioritized empowering civil society.
 
-##1.2 — Twitter founds BlueSky
+## 1.2 — Twitter founds BlueSky
 
 📲 TWEET: [Jack Dorsey, CEO of Twiiter, announces launch of BlueSky project](https://twitter.com/jack/status/1204766078468911106)
 
