@@ -681,7 +681,7 @@ Do I want or believe that X can die? No, that won't happen. X will continue to e
 
 We should remember how we ended up on BlueSky. Didn't we end up there precisely because we saw a related buzz on X that while we didn't know about it that's how we learned about it? Didn't we then see more accounts and especially those we value the most talking about it and that's what finally convinced us to try it? So, perhaps, we should also contribute to this exact social engineering. Therefore, I believe it would be very useful if, during our presence on X, we took care to refer to Bsky, our presence on it, and the encouragement in this direction. In any way that everyone thinks is best. Below, I have collected some such methods that can form the basis of a discussion or, why not, the basis of a more organized and coordinated action.
 
-### 3.3 — Epilogue
+## 3.3 — Epilogue
 
 📲 TWEET: [[Post στο BlueSky: "The deep goal of bluesky is to decentralize the social internet so that every individual controls their experience of it rather than having it be controlled by 5 random billionaires. Everyone thinks they signed up for a demuskified twitter...we actually signed an exciting and bizarre experiment."](https://bsky.app/profile/did:plc:kqbyr4gqt6p2l57htlsa4nha/post/3lcfzecynzk22?ref_src=embed&ref_url=https%253A%252F%252Fcdn.embedly.com%252Fwidgets%252Fmedia.html)](https://bsky.app/profile/did:plc:kqbyr4gqt6p2l57htlsa4nha/post/3lcfzecynzk22?ref_src=embed&ref_url=https%253A%252F%252Fcdn.embedly.com%252Fwidgets%252Fmedia.html)
 
