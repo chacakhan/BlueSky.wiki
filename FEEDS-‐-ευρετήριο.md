@@ -1,5 +1,3 @@
-# FEEDS
-
 Στο[ GoodFeeds](https://goodfeeds.co/all?p=1) θα βρείτε τα Top50 feeds με σειρά δημοφιλίας. 
 
 ## Χρηστικά Feeds
