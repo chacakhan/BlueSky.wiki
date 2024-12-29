@@ -1,6 +1,6 @@
 # FEEDS
 
-Στο[ GoodFeeds](https://goodfeeds.co/all?p=1) θα βρείτε feeds με σειρά δημοφιλίας. Εγώ πάντως σας δίνω ορισμένα από τα δικά μου αγαπημένα:
+Στο[ GoodFeeds](https://goodfeeds.co/all?p=1) θα βρείτε τα Top50 feeds με σειρά δημοφιλίας. 
 
 ## Χρηστικά Feeds
 
@@ -47,6 +47,8 @@
 →[ Έρωτας](https://bsky.app/profile/idiotypos.bsky.social/feed/aaanvgmytsun6)  —  Posts στα ελληνικά που αναφέρονται στον Έρωτα
 
 →[ Greek](https://bsky.app/profile/diakoptis.bsky.social/feed/aaamta7e2tnbw)  —  Όλα τα posts στα ελληνικά καθώς δημοσιεύονται
+
+→[To Feed της Ζύμης!](https://bsky.app/profile/did:plc:ibohu76izf6npg367aw4m2bs/feed/zymwnw) - οι καλύτερες ζύμες του ελληνικού BlueSky
 
 ## Δημιουργικά Feeds
 
