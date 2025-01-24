@@ -594,6 +594,8 @@ _**Ομαλή μετάβαση & στρατηγικές για μια καλύτ
 
 →[ The ‘Gram](https://bsky.app/profile/did:plc:vpkhqolt662uhesyj6nxm7ys/feed/followpics)  —  Μόνο posts που περιέχουν φωτογραφίες από accounts που ακολουθείς
 
+→[ Video](https://bsky.app/profile/bsky.app/feed/thevids)  —  Μόνο posts που περιέχουν video (με personalized αλγόριθμο)
+
 **Feeds Διεθνούς Ενδιαφέροντος**
 
 →[ Catch Up](https://bsky.app/profile/skyfeed.xyz/feed/catch-up)  —  Τα πιο δημοφιλή posts στο BlueSky τις τελευταίες 24ώρες
